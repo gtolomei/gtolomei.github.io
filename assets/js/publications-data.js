@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-11-28T13:21:41Z
+// Last updated: 2026-11-29T13:41:02Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -1482,7 +1482,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1145/1935826.1935875",
-    "citations": 149
+    "citations": 150
   },
   {
     "key": "W157734559",
@@ -1652,4 +1652,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-11-28T13:21:41Z"
+window.PUBLICATIONS_TS = "2026-11-29T13:41:02Z"
