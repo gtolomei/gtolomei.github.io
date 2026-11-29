@@ -1,0 +1,23 @@
+% palette: Blu Ateneo #003366 (Università degli Studi di Milano visual identity) + neutral grays
+\usepackage{xcolor}
+\providecommand{\unimihex}{003366}\definecolor{unimi}{HTML}{\unimihex}
+\colorlet{teal}{unimi}
+\colorlet{tealdark}{unimi}
+\colorlet{sky}{unimi}
+\definecolor{leaf}{HTML}{999999}
+\definecolor{ink}{HTML}{1A1A1A}
+\definecolor{muted}{HTML}{4D4D4D}
+\definecolor{subtle}{HTML}{999999}
+\definecolor{paper}{HTML}{F2F2F2}
+\colorlet{confbg}{unimi}\colorlet{conftx}{white}
+\colorlet{jourbg}{unimi!12!white}\colorlet{jourtx}{unimi}
+\colorlet{rankbg}{unimi!8!white}\colorlet{ranktx}{unimi}
+\usepackage{tikz}
+\usetikzlibrary{calc,shadings}
+\usepackage[hidelinks]{hyperref}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\newcommand{\me}{\textbf{Tolomei, G.}}
+\newcommand{\badge}[3]{% bg, fg, text
+  \tikz[baseline=(b.base)]\node[fill=#1,text=#2,rounded corners=2pt,inner xsep=3pt,inner ysep=1.6pt,font=\sffamily\scriptsize\bfseries,minimum width=1.25cm](b){#3};}
+\usepackage{needspace}

@@ -6,3 +6,7 @@ __pycache__/
 node_modules/
 prompt.md
 Claude outputs/
+assets/docs/cv-src/*.aux
+assets/docs/cv-src/*.log
+assets/docs/cv-src/*.out
+assets/docs/cv-src/*.pdf
