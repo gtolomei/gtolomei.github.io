@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-11-29T13:41:02Z
+// Last updated: 2026-11-30T15:35:08Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -534,9 +534,9 @@ window.PUBLICATIONS = [
     "title": "When Large Language Models Know the Table: A Framework for Assessing Data Contamination in Tabular Datasets",
     "authors": [
       "Matteo Silvestri",
-      "Veglianti, Fabiano",
-      "Giorgi, Flavio",
-      "Silvestri, Fabrizio",
+      "Fabiano Veglianti",
+      "Flavio Giorgi",
+      "Fabrizio Silvestri",
       "Gabriele Tolomei"
     ],
     "year": 2025,
@@ -705,6 +705,27 @@ window.PUBLICATIONS = [
     "citations": 14
   },
   {
+    "key": "W4385749934",
+    "title": "A Survey on Decentralized Federated Learning",
+    "authors": [
+      "Edoardo Gabrielli",
+      "Di Pietro, Anthony",
+      "Fenoglio, Dario",
+      "Pica, Giovanni",
+      "Gabriele Tolomei"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "venue_full": "arXiv",
+    "venue_key": null,
+    "type": "preprint",
+    "topics": [
+      "federated"
+    ],
+    "url": "http://arxiv.org/abs/2308.04604",
+    "citations": 98
+  },
+  {
     "key": "W4384828640",
     "title": "FLIRT: Federated Learning for Information Retrieval",
     "authors": [
@@ -742,7 +763,7 @@ window.PUBLICATIONS = [
       "llm"
     ],
     "url": "https://doi.org/10.1109/cogmi58952.2023.00027",
-    "citations": 17
+    "citations": 16
   },
   {
     "key": "W4387068289",
@@ -832,7 +853,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://doi.org/10.1109/tai.2022.3223892",
-    "citations": 43
+    "citations": 44
   },
   {
     "key": "W4298169105",
@@ -958,7 +979,7 @@ window.PUBLICATIONS = [
       "federated"
     ],
     "url": "https://doi.org/10.1109/access.2022.3229124",
-    "citations": 35
+    "citations": 37
   },
   {
     "key": "W3001944142",
@@ -995,7 +1016,7 @@ window.PUBLICATIONS = [
     "year": 2020,
     "venue": "DMKD",
     "venue_full": "Data Mining and Knowledge Discovery",
-    "venue_key": "dmkd",
+    "venue_key": "datamine",
     "type": "q1",
     "topics": [
       "adversarial"
@@ -1648,8 +1669,8 @@ window.PUBLICATIONS = [
   }
 ];
 window.SCHOLAR = {
-  "citations": 2809,
+  "citations": 2821,
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-11-29T13:41:02Z"
+window.PUBLICATIONS_TS = "2026-11-30T15:35:08Z"
