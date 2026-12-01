@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-11-30T15:35:08Z
+// Last updated: 2026-12-01T22:57:33Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -319,7 +319,7 @@ window.PUBLICATIONS = [
     "title": "Enhancing XAI Narratives through Multi-Narrative Refinement and Knowledge Distillation",
     "authors": [
       "Flavio Giorgi",
-      "Silvestri, Matteo",
+      "Matteo Silvestri",
       "Cesare Campagnano",
       "Fabrizio Silvestri",
       "Gabriele Tolomei"
@@ -1102,7 +1102,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1109/mcom.2017.1700871",
-    "citations": 138
+    "citations": 140
   },
   {
     "key": "W2886626623",
@@ -1673,4 +1673,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-11-30T15:35:08Z"
+window.PUBLICATIONS_TS = "2026-12-01T22:57:33Z"
