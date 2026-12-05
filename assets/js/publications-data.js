@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-04T05:31:06Z
+// Last updated: 2026-12-05T13:40:59Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -65,6 +65,34 @@ window.PUBLICATIONS = [
     ],
     "url": "https://doi.org/10.1145/3799682.3840564",
     "citations": 7
+  },
+  {
+    "key": "W7242612934",
+    "title": "Evaluating Enterprise Agents from the Traces They Leave",
+    "authors": [
+      "Lorenzo Antonelli",
+      "Negar Arabzadeh",
+      "Mert Cemri",
+      "Andrea Ermellino",
+      "Emmanuele Lacavalla",
+      "Leonardo Martini",
+      "Andrea Rossi",
+      "Stella Rubini",
+      "Fabrizio Silvestri",
+      "Gabriele Tolomei",
+      "Fabian Triefenbach",
+      "Shuyi Yang"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "venue_full": "arXiv",
+    "venue_key": null,
+    "type": "preprint",
+    "topics": [
+      "misc"
+    ],
+    "url": "https://arxiv.org/abs/2612.05459",
+    "citations": 0
   },
   {
     "key": "W7212003216",
@@ -527,7 +555,7 @@ window.PUBLICATIONS = [
       "federated"
     ],
     "url": "https://doi.org/10.1109/tifs.2025.3608671",
-    "citations": 15
+    "citations": 16
   },
   {
     "key": "W4416619852",
@@ -628,7 +656,7 @@ window.PUBLICATIONS = [
       "Jin Huang",
       "Kaushiki Nag",
       "Kun Kuang",
-      "Ning, Xin",
+      "Xin Ning",
       "Gabriele Tolomei"
     ],
     "year": 2024,
@@ -709,9 +737,9 @@ window.PUBLICATIONS = [
     "title": "A Survey on Decentralized Federated Learning",
     "authors": [
       "Edoardo Gabrielli",
-      "Di Pietro, Anthony",
-      "Fenoglio, Dario",
-      "Pica, Giovanni",
+      "A. Di Pietro",
+      "Dario Fenoglio",
+      "Giovanni Pica",
       "Gabriele Tolomei"
     ],
     "year": 2023,
@@ -1016,7 +1044,7 @@ window.PUBLICATIONS = [
     "year": 2020,
     "venue": "DMKD",
     "venue_full": "Data Mining and Knowledge Discovery",
-    "venue_key": "dmkd",
+    "venue_key": "datamine",
     "type": "q1",
     "topics": [
       "adversarial"
@@ -1203,7 +1231,7 @@ window.PUBLICATIONS = [
       "security"
     ],
     "url": "https://doi.org/10.1145/2754933",
-    "citations": 32
+    "citations": 33
   },
   {
     "key": "W2069361640",
@@ -1673,4 +1701,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-04T05:31:06Z"
+window.PUBLICATIONS_TS = "2026-12-05T13:40:59Z"

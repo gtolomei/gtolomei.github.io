@@ -65,6 +65,34 @@
     "citations": 7
   },
   {
+    "key": "W7242612934",
+    "title": "Evaluating Enterprise Agents from the Traces They Leave",
+    "authors": [
+      "Lorenzo Antonelli",
+      "Negar Arabzadeh",
+      "Mert Cemri",
+      "Andrea Ermellino",
+      "Emmanuele Lacavalla",
+      "Leonardo Martini",
+      "Andrea Rossi",
+      "Stella Rubini",
+      "Fabrizio Silvestri",
+      "Gabriele Tolomei",
+      "Fabian Triefenbach",
+      "Shuyi Yang"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "venue_full": "arXiv",
+    "venue_key": null,
+    "type": "preprint",
+    "topics": [
+      "misc"
+    ],
+    "url": "https://arxiv.org/abs/2612.05459",
+    "citations": 0
+  },
+  {
     "key": "W7212003216",
     "title": "Explaining AI Agents through Execution Traces",
     "authors": [
@@ -525,7 +553,7 @@
       "federated"
     ],
     "url": "https://doi.org/10.1109/tifs.2025.3608671",
-    "citations": 15
+    "citations": 16
   },
   {
     "key": "W4416619852",
@@ -626,7 +654,7 @@
       "Jin Huang",
       "Kaushiki Nag",
       "Kun Kuang",
-      "Ning, Xin",
+      "Xin Ning",
       "Gabriele Tolomei"
     ],
     "year": 2024,
@@ -707,9 +735,9 @@
     "title": "A Survey on Decentralized Federated Learning",
     "authors": [
       "Edoardo Gabrielli",
-      "Di Pietro, Anthony",
-      "Fenoglio, Dario",
-      "Pica, Giovanni",
+      "A. Di Pietro",
+      "Dario Fenoglio",
+      "Giovanni Pica",
       "Gabriele Tolomei"
     ],
     "year": 2023,
@@ -1014,7 +1042,7 @@
     "year": 2020,
     "venue": "DMKD",
     "venue_full": "Data Mining and Knowledge Discovery",
-    "venue_key": "dmkd",
+    "venue_key": "datamine",
     "type": "q1",
     "topics": [
       "adversarial"
@@ -1201,7 +1229,7 @@
       "security"
     ],
     "url": "https://doi.org/10.1145/2754933",
-    "citations": 32
+    "citations": 33
   },
   {
     "key": "W2069361640",
