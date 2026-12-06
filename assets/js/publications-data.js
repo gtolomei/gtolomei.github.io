@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-05T13:40:59Z
+// Last updated: 2026-12-06T13:36:40Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -1044,7 +1044,7 @@ window.PUBLICATIONS = [
     "year": 2020,
     "venue": "DMKD",
     "venue_full": "Data Mining and Knowledge Discovery",
-    "venue_key": "datamine",
+    "venue_key": "dmkd",
     "type": "q1",
     "topics": [
       "adversarial"
@@ -1697,8 +1697,8 @@ window.PUBLICATIONS = [
   }
 ];
 window.SCHOLAR = {
-  "citations": 2824,
+  "citations": 2827,
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-05T13:40:59Z"
+window.PUBLICATIONS_TS = "2026-12-06T13:36:40Z"
