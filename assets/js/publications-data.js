@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-06T13:36:40Z
+// Last updated: 2026-12-07T15:31:29Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -1130,7 +1130,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1109/mcom.2017.1700871",
-    "citations": 140
+    "citations": 141
   },
   {
     "key": "W2886626623",
@@ -1697,8 +1697,8 @@ window.PUBLICATIONS = [
   }
 ];
 window.SCHOLAR = {
-  "citations": 2827,
+  "citations": 2829,
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-06T13:36:40Z"
+window.PUBLICATIONS_TS = "2026-12-07T15:31:29Z"
