@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-07T15:31:29Z
+// Last updated: 2026-12-08T15:34:43Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -449,7 +449,7 @@ window.PUBLICATIONS = [
       "recommender"
     ],
     "url": "https://doi.org/10.1145/3731683",
-    "citations": 14
+    "citations": 15
   },
   {
     "key": "W7235814506",
@@ -906,7 +906,7 @@ window.PUBLICATIONS = [
       "recommender"
     ],
     "url": "http://arxiv.org/abs/2208.04222",
-    "citations": 47
+    "citations": 48
   },
   {
     "key": "W4320024272",
@@ -965,7 +965,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://doi.org/10.1109/ijcnn55064.2022.9892367",
-    "citations": 8
+    "citations": 7
   },
   {
     "key": "W4306317232",
@@ -987,7 +987,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://doi.org/10.1145/3511808.3557429",
-    "citations": 87
+    "citations": 86
   },
   {
     "key": "W4311721665",
@@ -1087,7 +1087,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://doi.org/10.1109/tkde.2019.2945326",
-    "citations": 23
+    "citations": 22
   },
   {
     "key": "W2943467804",
@@ -1130,7 +1130,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1109/mcom.2017.1700871",
-    "citations": 141
+    "citations": 142
   },
   {
     "key": "W2886626623",
@@ -1701,4 +1701,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-07T15:31:29Z"
+window.PUBLICATIONS_TS = "2026-12-08T15:34:43Z"
