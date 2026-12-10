@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-09T18:13:32Z
+// Last updated: 2026-12-10T20:01:32Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -751,7 +751,7 @@ window.PUBLICATIONS = [
       "federated"
     ],
     "url": "http://arxiv.org/abs/2308.04604",
-    "citations": 98
+    "citations": 99
   },
   {
     "key": "W4384828640",
@@ -906,7 +906,7 @@ window.PUBLICATIONS = [
       "recommender"
     ],
     "url": "http://arxiv.org/abs/2208.04222",
-    "citations": 48
+    "citations": 49
   },
   {
     "key": "W4320024272",
@@ -987,7 +987,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://doi.org/10.1145/3511808.3557429",
-    "citations": 86
+    "citations": 87
   },
   {
     "key": "W4311721665",
@@ -1044,13 +1044,13 @@ window.PUBLICATIONS = [
     "year": 2020,
     "venue": "DMKD",
     "venue_full": "Data Mining and Knowledge Discovery",
-    "venue_key": "dmkd",
+    "venue_key": "datamine",
     "type": "q1",
     "topics": [
       "adversarial"
     ],
     "url": "https://doi.org/10.1007/s10618-020-00694-9",
-    "citations": 65
+    "citations": 66
   },
   {
     "key": "W2987678574",
@@ -1312,7 +1312,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1145/2493175.2493179",
-    "citations": 70
+    "citations": 71
   },
   {
     "key": "W102760613",
@@ -1531,7 +1531,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1145/1935826.1935875",
-    "citations": 150
+    "citations": 155
   },
   {
     "key": "W157734559",
@@ -1673,7 +1673,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1109/tce.2006.1605032",
-    "citations": 98
+    "citations": 100
   },
   {
     "key": "W2148346729",
@@ -1693,7 +1693,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1109/icce.2006.1598338",
-    "citations": 16
+    "citations": 17
   }
 ];
 window.SCHOLAR = {
@@ -1701,4 +1701,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-09T18:13:32Z"
+window.PUBLICATIONS_TS = "2026-12-10T20:01:32Z"
