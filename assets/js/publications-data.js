@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-10T20:01:32Z
+// Last updated: 2026-12-11T20:58:42Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -449,7 +449,7 @@ window.PUBLICATIONS = [
       "recommender"
     ],
     "url": "https://doi.org/10.1145/3731683",
-    "citations": 15
+    "citations": 16
   },
   {
     "key": "W7235814506",
@@ -490,6 +490,26 @@ window.PUBLICATIONS = [
     "citations": 0
   },
   {
+    "key": "W4403564539",
+    "title": "Natural Language Counterfactual Explanations for Graphs Using Large Language Models",
+    "authors": [
+      "Flavio Giorgi",
+      "Cesare Campagnano",
+      "Fabrizio Silvestri",
+      "Gabriele Tolomei"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "venue_full": "arXiv",
+    "venue_key": null,
+    "type": "preprint",
+    "topics": [
+      "xai"
+    ],
+    "url": "https://proceedings.mlr.press/v258/giorgi25a.html",
+    "citations": 14
+  },
+  {
     "key": "W4415026067",
     "title": "One Search Fits All: Pareto-Optimal Eco-Friendly Model Selection",
     "authors": [
@@ -508,7 +528,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "http://arxiv.org/abs/2505.01468",
-    "citations": 5
+    "citations": 6
   },
   {
     "key": "W4412082038",
@@ -713,26 +733,6 @@ window.PUBLICATIONS = [
     "citations": 4
   },
   {
-    "key": "W4403564539",
-    "title": "Natural Language Counterfactual Explanations for Graphs Using Large Language Models",
-    "authors": [
-      "Flavio Giorgi",
-      "Cesare Campagnano",
-      "Fabrizio Silvestri",
-      "Gabriele Tolomei"
-    ],
-    "year": 2024,
-    "venue": "arXiv",
-    "venue_full": "arXiv",
-    "venue_key": null,
-    "type": "preprint",
-    "topics": [
-      "xai"
-    ],
-    "url": "http://arxiv.org/abs/2410.09295",
-    "citations": 14
-  },
-  {
     "key": "W4385749934",
     "title": "A Survey on Decentralized Federated Learning",
     "authors": [
@@ -751,7 +751,7 @@ window.PUBLICATIONS = [
       "federated"
     ],
     "url": "http://arxiv.org/abs/2308.04604",
-    "citations": 99
+    "citations": 98
   },
   {
     "key": "W4384828640",
@@ -987,7 +987,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://doi.org/10.1145/3511808.3557429",
-    "citations": 87
+    "citations": 85
   },
   {
     "key": "W4311721665",
@@ -1050,7 +1050,7 @@ window.PUBLICATIONS = [
       "adversarial"
     ],
     "url": "https://doi.org/10.1007/s10618-020-00694-9",
-    "citations": 66
+    "citations": 65
   },
   {
     "key": "W2987678574",
@@ -1069,7 +1069,7 @@ window.PUBLICATIONS = [
       "adversarial"
     ],
     "url": "https://doi.org/10.1145/3357384.3358149",
-    "citations": 42
+    "citations": 41
   },
   {
     "key": "W2979156612",
@@ -1130,7 +1130,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1109/mcom.2017.1700871",
-    "citations": 142
+    "citations": 138
   },
   {
     "key": "W2886626623",
@@ -1252,7 +1252,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1145/2783258.2788581",
-    "citations": 41
+    "citations": 40
   },
   {
     "key": "W2079029214",
@@ -1484,14 +1484,14 @@ window.PUBLICATIONS = [
       "Gabriele Tolomei"
     ],
     "year": 2011,
-    "venue": "Repository",
-    "venue_full": "IMT Institutional Repository (IMT School for Advanced Studies Lucca)",
+    "venue": "ERCIM News",
+    "venue_full": "ERCIM news/ERCIM news online edition",
     "venue_key": null,
     "type": "other",
     "topics": [
       "ir"
     ],
-    "url": "http://eprints.imtlucca.it/1451/1/Ercim_News_Ceccarelli_2011.pdf",
+    "url": "https://dblp.uni-trier.de/db/journals/ercim/ercim2011.html#CeccarelliGLNPT11",
     "citations": 1
   },
   {
@@ -1531,7 +1531,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1145/1935826.1935875",
-    "citations": 155
+    "citations": 154
   },
   {
     "key": "W157734559",
@@ -1645,14 +1645,14 @@ window.PUBLICATIONS = [
       "Gabriele Tolomei"
     ],
     "year": 2008,
-    "venue": "Repository",
-    "venue_full": "IRIS Research product catalog (Sapienza University of Rome)",
+    "venue": "ERCIM News",
+    "venue_full": "ERCIM news/ERCIM news online edition",
     "venue_key": null,
     "type": "other",
     "topics": [
       "misc"
     ],
-    "url": "http://hdl.handle.net/11573/1382684",
+    "url": "http://dblp.uni-trier.de/db/journals/ercim/ercim2008.html#LaforenzaNST08",
     "citations": 0
   },
   {
@@ -1697,8 +1697,8 @@ window.PUBLICATIONS = [
   }
 ];
 window.SCHOLAR = {
-  "citations": 2829,
+  "citations": 2831,
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-10T20:01:32Z"
+window.PUBLICATIONS_TS = "2026-12-11T20:58:42Z"
