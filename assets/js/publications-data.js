@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-11T20:58:42Z
+// Last updated: 2026-12-12T19:44:21Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -837,7 +837,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1145/3539618.3592070",
-    "citations": 48
+    "citations": 49
   },
   {
     "key": "CF-Gnnexplainer: Counterfactual Explanations for Graph Neural Networks",
@@ -906,7 +906,7 @@ window.PUBLICATIONS = [
       "recommender"
     ],
     "url": "http://arxiv.org/abs/2208.04222",
-    "citations": 49
+    "citations": 50
   },
   {
     "key": "W4320024272",
@@ -1044,7 +1044,7 @@ window.PUBLICATIONS = [
     "year": 2020,
     "venue": "DMKD",
     "venue_full": "Data Mining and Knowledge Discovery",
-    "venue_key": "datamine",
+    "venue_key": "dmkd",
     "type": "q1",
     "topics": [
       "adversarial"
@@ -1069,7 +1069,7 @@ window.PUBLICATIONS = [
       "adversarial"
     ],
     "url": "https://doi.org/10.1145/3357384.3358149",
-    "citations": 41
+    "citations": 42
   },
   {
     "key": "W2979156612",
@@ -1697,8 +1697,8 @@ window.PUBLICATIONS = [
   }
 ];
 window.SCHOLAR = {
-  "citations": 2831,
+  "citations": 2844,
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-11T20:58:42Z"
+window.PUBLICATIONS_TS = "2026-12-12T19:44:21Z"
