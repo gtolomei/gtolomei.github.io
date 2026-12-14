@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-13T19:24:48Z
+// Last updated: 2026-12-14T21:13:11Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -791,7 +791,7 @@ window.PUBLICATIONS = [
       "llm"
     ],
     "url": "https://doi.org/10.1109/cogmi58952.2023.00027",
-    "citations": 16
+    "citations": 17
   },
   {
     "key": "W4387068289",
@@ -1007,7 +1007,7 @@ window.PUBLICATIONS = [
       "federated"
     ],
     "url": "https://doi.org/10.1109/access.2022.3229124",
-    "citations": 37
+    "citations": 38
   },
   {
     "key": "W3001944142",
@@ -1050,7 +1050,7 @@ window.PUBLICATIONS = [
       "adversarial"
     ],
     "url": "https://doi.org/10.1007/s10618-020-00694-9",
-    "citations": 67
+    "citations": 68
   },
   {
     "key": "W2987678574",
@@ -1552,7 +1552,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1007/978-3-642-24469-8_39",
-    "citations": 24
+    "citations": 25
   },
   {
     "key": "W1987000429",
@@ -1673,7 +1673,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1109/tce.2006.1605032",
-    "citations": 100
+    "citations": 101
   },
   {
     "key": "W2148346729",
@@ -1701,4 +1701,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-13T19:24:48Z"
+window.PUBLICATIONS_TS = "2026-12-14T21:13:11Z"
