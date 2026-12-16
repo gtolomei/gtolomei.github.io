@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-16T00:41:12Z
+// Last updated: 2026-12-16T15:40:40Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -301,6 +301,27 @@ window.PUBLICATIONS = [
     "citations": 1
   },
   {
+    "key": "W4416619852",
+    "title": "When Large Language Models Know the Table: A Framework for Assessing Data Contamination in Tabular Datasets",
+    "authors": [
+      "Matteo Silvestri",
+      "Fabiano Veglianti",
+      "Flavio Giorgi",
+      "Fabrizio Silvestri",
+      "Gabriele Tolomei"
+    ],
+    "year": 2026,
+    "venue": "Third Annual Conference on Language Modeling (COLM 2026)",
+    "venue_full": "Third Annual Conference on Language Modeling (COLM 2026)",
+    "venue_key": null,
+    "type": "other",
+    "topics": [
+      "llm"
+    ],
+    "url": "https://doi.org/10.52202/087202-0731",
+    "citations": 8
+  },
+  {
     "key": "A Survey on Explainable AI Narratives Based on Large Language Models",
     "title": "A Survey on Explainable AI Narratives Based on Large Language Models",
     "authors": [
@@ -576,27 +597,6 @@ window.PUBLICATIONS = [
     ],
     "url": "https://doi.org/10.1109/tifs.2025.3608671",
     "citations": 16
-  },
-  {
-    "key": "W4416619852",
-    "title": "When Large Language Models Know the Table: A Framework for Assessing Data Contamination in Tabular Datasets",
-    "authors": [
-      "Matteo Silvestri",
-      "Fabiano Veglianti",
-      "Flavio Giorgi",
-      "Fabrizio Silvestri",
-      "Gabriele Tolomei"
-    ],
-    "year": 2025,
-    "venue": "arXiv",
-    "venue_full": "arXiv",
-    "venue_key": null,
-    "type": "preprint",
-    "topics": [
-      "llm"
-    ],
-    "url": "https://arxiv.org/abs/2510.20351",
-    "citations": 8
   },
   {
     "key": "W4393118871",
@@ -1701,4 +1701,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-16T00:41:12Z"
+window.PUBLICATIONS_TS = "2026-12-16T15:40:40Z"
