@@ -256,7 +256,7 @@
       "recommender"
     ],
     "url": "https://arxiv.org/abs/2606.07688",
-    "citations": 4
+    "citations": 5
   },
   {
     "key": "W7167350586",
@@ -735,7 +735,7 @@
     "title": "A Survey on Decentralized Federated Learning",
     "authors": [
       "Edoardo Gabrielli",
-      "A. Di Pietro",
+      "Anthony Di Pietro",
       "Dario Fenoglio",
       "Giovanni Pica",
       "Gabriele Tolomei"
@@ -749,7 +749,7 @@
       "federated"
     ],
     "url": "http://arxiv.org/abs/2308.04604",
-    "citations": 99
+    "citations": 100
   },
   {
     "key": "W4384828640",

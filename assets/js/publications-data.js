@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-17T11:15:25Z
+// Last updated: 2026-12-18T10:50:04Z
 window.PUBLICATIONS = [
   {
     "key": "W7128095008",
@@ -258,7 +258,7 @@ window.PUBLICATIONS = [
       "recommender"
     ],
     "url": "https://arxiv.org/abs/2606.07688",
-    "citations": 4
+    "citations": 5
   },
   {
     "key": "W7167350586",
@@ -737,7 +737,7 @@ window.PUBLICATIONS = [
     "title": "A Survey on Decentralized Federated Learning",
     "authors": [
       "Edoardo Gabrielli",
-      "A. Di Pietro",
+      "Anthony Di Pietro",
       "Dario Fenoglio",
       "Giovanni Pica",
       "Gabriele Tolomei"
@@ -751,7 +751,7 @@ window.PUBLICATIONS = [
       "federated"
     ],
     "url": "http://arxiv.org/abs/2308.04604",
-    "citations": 99
+    "citations": 100
   },
   {
     "key": "W4384828640",
@@ -1701,4 +1701,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-17T11:15:25Z"
+window.PUBLICATIONS_TS = "2026-12-18T10:50:04Z"
