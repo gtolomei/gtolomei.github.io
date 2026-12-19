@@ -1,6 +1,30 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-18T10:50:04Z
+// Last updated: 2026-12-19T10:19:41Z
 window.PUBLICATIONS = [
+  {
+    "key": "W7252844921",
+    "title": "Cell Knowledge Curation via Agent Swarms",
+    "authors": [
+      "Matteo Silvestri",
+      "Luigi Sigillo",
+      "Francesco Tabaro",
+      "Vittorio Perera",
+      "Gabriele Tolomei",
+      "Julio Sáez-Rodríguez",
+      "Aurélien J. F. Dugourd",
+      "Fabio Petroni"
+    ],
+    "year": 2026,
+    "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "venue_full": "bioRxiv (Cold Spring Harbor Laboratory)",
+    "venue_key": null,
+    "type": "preprint",
+    "topics": [
+      "misc"
+    ],
+    "url": "https://doi.org/10.64898/2026.12.11.773372",
+    "citations": 0
+  },
   {
     "key": "W7128095008",
     "title": "Counterfactual Explanations for Hypergraph Neural Networks",
@@ -152,7 +176,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1016/j.iot.2026.101906",
-    "citations": 5
+    "citations": 6
   },
   {
     "key": "W7225085741",
@@ -528,7 +552,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://proceedings.mlr.press/v258/giorgi25a.html",
-    "citations": 14
+    "citations": 15
   },
   {
     "key": "W4415026067",
@@ -617,7 +641,7 @@ window.PUBLICATIONS = [
       "unlearning"
     ],
     "url": "http://arxiv.org/abs/2403.14339",
-    "citations": 22
+    "citations": 23
   },
   {
     "key": "W4399286125",
@@ -690,7 +714,7 @@ window.PUBLICATIONS = [
       "fairness"
     ],
     "url": "http://arxiv.org/abs/2404.15760",
-    "citations": 11
+    "citations": 12
   },
   {
     "key": "W4401863450",
@@ -751,7 +775,7 @@ window.PUBLICATIONS = [
       "federated"
     ],
     "url": "http://arxiv.org/abs/2308.04604",
-    "citations": 100
+    "citations": 102
   },
   {
     "key": "W4384828640",
@@ -881,7 +905,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://doi.org/10.1109/tai.2022.3223892",
-    "citations": 44
+    "citations": 45
   },
   {
     "key": "W4298169105",
@@ -906,7 +930,7 @@ window.PUBLICATIONS = [
       "recommender"
     ],
     "url": "http://arxiv.org/abs/2208.04222",
-    "citations": 50
+    "citations": 51
   },
   {
     "key": "W4320024272",
@@ -987,7 +1011,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://doi.org/10.1145/3511808.3557429",
-    "citations": 85
+    "citations": 86
   },
   {
     "key": "W4311721665",
@@ -1029,7 +1053,7 @@ window.PUBLICATIONS = [
       "security"
     ],
     "url": "https://doi.org/10.1109/msec.2019.2961649",
-    "citations": 36
+    "citations": 38
   },
   {
     "key": "W2955686665",
@@ -1044,13 +1068,13 @@ window.PUBLICATIONS = [
     "year": 2020,
     "venue": "DMKD",
     "venue_full": "Data Mining and Knowledge Discovery",
-    "venue_key": "dmkd",
+    "venue_key": "datamine",
     "type": "q1",
     "topics": [
       "adversarial"
     ],
     "url": "https://doi.org/10.1007/s10618-020-00694-9",
-    "citations": 69
+    "citations": 70
   },
   {
     "key": "W2987678574",
@@ -1087,7 +1111,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://doi.org/10.1109/tkde.2019.2945326",
-    "citations": 22
+    "citations": 23
   },
   {
     "key": "W2943467804",
@@ -1109,7 +1133,7 @@ window.PUBLICATIONS = [
       "security"
     ],
     "url": "https://doi.org/10.1109/eurosp.2019.00045",
-    "citations": 66
+    "citations": 67
   },
   {
     "key": "W2786484447",
@@ -1130,7 +1154,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1109/mcom.2017.1700871",
-    "citations": 138
+    "citations": 140
   },
   {
     "key": "W2886626623",
@@ -1170,7 +1194,7 @@ window.PUBLICATIONS = [
       "recommender"
     ],
     "url": "https://doi.org/10.1007/s41060-018-0122-1",
-    "citations": 30
+    "citations": 31
   },
   {
     "key": "10.1145/3097983.3098039",
@@ -1252,7 +1276,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1145/2783258.2788581",
-    "citations": 40
+    "citations": 41
   },
   {
     "key": "W2079029214",
@@ -1312,7 +1336,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1145/2493175.2493179",
-    "citations": 71
+    "citations": 72
   },
   {
     "key": "W102760613",
@@ -1429,7 +1453,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1145/2245276.2231939",
-    "citations": 8
+    "citations": 9
   },
   {
     "key": "W1619182398",
@@ -1531,7 +1555,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1145/1935826.1935875",
-    "citations": 154
+    "citations": 156
   },
   {
     "key": "W157734559",
@@ -1552,7 +1576,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1007/978-3-642-24469-8_39",
-    "citations": 25
+    "citations": 27
   },
   {
     "key": "W1987000429",
@@ -1701,4 +1725,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-18T10:50:04Z"
+window.PUBLICATIONS_TS = "2026-12-19T10:19:41Z"
