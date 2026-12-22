@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-21T12:08:35Z
+// Last updated: 2026-12-22T11:56:56Z
 window.PUBLICATIONS = [
   {
     "key": "W7252844921",
@@ -282,7 +282,7 @@ window.PUBLICATIONS = [
       "recommender"
     ],
     "url": "https://arxiv.org/abs/2606.07688",
-    "citations": 5
+    "citations": 6
   },
   {
     "key": "W7167350586",
@@ -450,7 +450,7 @@ window.PUBLICATIONS = [
       "fairness"
     ],
     "url": "https://doi.org/10.1145/3746252.3761341",
-    "citations": 12
+    "citations": 13
   },
   {
     "key": "W4416610251",
@@ -1725,4 +1725,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-21T12:08:35Z"
+window.PUBLICATIONS_TS = "2026-12-22T11:56:56Z"
