@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-23T11:47:01Z
+// Last updated: 2026-12-24T11:49:10Z
 window.PUBLICATIONS = [
   {
     "key": "W7252844921",
@@ -138,7 +138,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://arxiv.org/abs/2609.06063",
-    "citations": 0
+    "citations": 1
   },
   {
     "key": "W7140102874",
@@ -149,7 +149,7 @@ window.PUBLICATIONS = [
     ],
     "year": 2026,
     "venue": "LNCS",
-    "venue_full": "Lecture notes in computer science",
+    "venue_full": "Lecture Notes in Computer Science",
     "venue_key": null,
     "type": "other",
     "topics": [
@@ -231,8 +231,8 @@ window.PUBLICATIONS = [
       "Gabriele Tolomei"
     ],
     "year": 2026,
-    "venue": "Communications in computer and information science",
-    "venue_full": "Communications in computer and information science",
+    "venue": "Communications in Computer and Information Science",
+    "venue_full": "Communications in Computer and Information Science",
     "venue_key": null,
     "type": "other",
     "topics": [
@@ -658,7 +658,7 @@ window.PUBLICATIONS = [
     ],
     "year": 2024,
     "venue": "LNCS",
-    "venue_full": "Lecture notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
+    "venue_full": "Lecture Notes of the Institute for Computer Sciences, Social Informatics and Telecommunications Engineering",
     "venue_key": null,
     "type": "other",
     "topics": [
@@ -950,7 +950,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1109/bigdata55660.2022.10020920",
-    "citations": 5
+    "citations": 6
   },
   {
     "key": "W4320561400",
@@ -1427,7 +1427,7 @@ window.PUBLICATIONS = [
     ],
     "year": 2013,
     "venue": "LNCS",
-    "venue_full": "Lecture notes in computer science",
+    "venue_full": "Lecture Notes in Computer Science",
     "venue_key": null,
     "type": "other",
     "topics": [
@@ -1466,7 +1466,7 @@ window.PUBLICATIONS = [
     ],
     "year": 2012,
     "venue": "LNCS",
-    "venue_full": "Lecture notes in computer science",
+    "venue_full": "Lecture Notes in Computer Science",
     "venue_key": null,
     "type": "other",
     "topics": [
@@ -1569,7 +1569,7 @@ window.PUBLICATIONS = [
     ],
     "year": 2011,
     "venue": "LNCS",
-    "venue_full": "Lecture notes in computer science",
+    "venue_full": "Lecture Notes in Computer Science",
     "venue_key": null,
     "type": "other",
     "topics": [
@@ -1725,4 +1725,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-23T11:47:01Z"
+window.PUBLICATIONS_TS = "2026-12-24T11:49:10Z"
