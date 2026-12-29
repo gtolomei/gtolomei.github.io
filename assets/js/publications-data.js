@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-28T13:15:36Z
+// Last updated: 2026-12-29T12:41:01Z
 window.PUBLICATIONS = [
   {
     "key": "W7252844921",
@@ -138,7 +138,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://arxiv.org/abs/2609.06063",
-    "citations": 1
+    "citations": 2
   },
   {
     "key": "W7140102874",
@@ -795,7 +795,7 @@ window.PUBLICATIONS = [
       "ir"
     ],
     "url": "https://doi.org/10.1145/3539618.3591926",
-    "citations": 12
+    "citations": 13
   },
   {
     "key": "W4391923572",
@@ -1255,7 +1255,7 @@ window.PUBLICATIONS = [
       "security"
     ],
     "url": "https://doi.org/10.1145/2754933",
-    "citations": 33
+    "citations": 34
   },
   {
     "key": "W2069361640",
@@ -1725,4 +1725,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-28T13:15:36Z"
+window.PUBLICATIONS_TS = "2026-12-29T12:41:01Z"
