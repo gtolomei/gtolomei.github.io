@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-30T11:57:08Z
+// Last updated: 2026-12-31T12:39:28Z
 window.PUBLICATIONS = [
   {
     "key": "W7252844921",
@@ -88,7 +88,7 @@ window.PUBLICATIONS = [
       "llm"
     ],
     "url": "https://doi.org/10.1145/3799682.3840564",
-    "citations": 7
+    "citations": 8
   },
   {
     "key": "W7242612934",
@@ -176,7 +176,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1016/j.iot.2026.101906",
-    "citations": 6
+    "citations": 8
   },
   {
     "key": "W7225085741",
@@ -1133,7 +1133,7 @@ window.PUBLICATIONS = [
       "security"
     ],
     "url": "https://doi.org/10.1109/eurosp.2019.00045",
-    "citations": 67
+    "citations": 68
   },
   {
     "key": "W2786484447",
@@ -1154,7 +1154,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1109/mcom.2017.1700871",
-    "citations": 141
+    "citations": 142
   },
   {
     "key": "W2886626623",
@@ -1725,4 +1725,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-30T11:57:08Z"
+window.PUBLICATIONS_TS = "2026-12-31T12:39:28Z"
