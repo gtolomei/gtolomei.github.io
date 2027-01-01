@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2026-12-31T12:39:28Z
+// Last updated: 2027-01-01T13:08:10Z
 window.PUBLICATIONS = [
   {
     "key": "W7252844921",
@@ -176,7 +176,7 @@ window.PUBLICATIONS = [
       "misc"
     ],
     "url": "https://doi.org/10.1016/j.iot.2026.101906",
-    "citations": 8
+    "citations": 6
   },
   {
     "key": "W7225085741",
@@ -552,7 +552,7 @@ window.PUBLICATIONS = [
       "xai"
     ],
     "url": "https://proceedings.mlr.press/v258/giorgi25a.html",
-    "citations": 15
+    "citations": 16
   },
   {
     "key": "W4415026067",
@@ -775,7 +775,7 @@ window.PUBLICATIONS = [
       "federated"
     ],
     "url": "http://arxiv.org/abs/2308.04604",
-    "citations": 102
+    "citations": 103
   },
   {
     "key": "W4384828640",
@@ -1339,25 +1339,25 @@ window.PUBLICATIONS = [
     "citations": 73
   },
   {
-    "key": "W102760613",
+    "key": "W7132600776",
     "title": "Modeling and Predicting the Task-By-Task Behavior of Search Engine Users",
     "authors": [
-      "Claudio Lucchese",
-      "Salvatore Orlando",
-      "Raffaele Perego",
-      "Fabrizio Silvestri",
-      "Gabriele Tolomei"
+      "Lucchese C",
+      "Orlando S",
+      "Perego R.",
+      "Gabriele Tolomei",
+      "Silvestri F."
     ],
     "year": 2013,
-    "venue": "Repository",
-    "venue_full": "IRIS Research product catalog (Sapienza University of Rome)",
+    "venue": "CNR ExploRA",
+    "venue_full": "CNR ExploRA",
     "venue_key": null,
     "type": "other",
     "topics": [
       "ir"
     ],
-    "url": "https://hdl.handle.net/11573/1382673",
-    "citations": 10
+    "url": "http://dl.acm.org/citation.cfm?id=2491768",
+    "citations": 0
   },
   {
     "key": "W1588334334",
@@ -1725,4 +1725,4 @@ window.SCHOLAR = {
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2026-12-31T12:39:28Z"
+window.PUBLICATIONS_TS = "2027-01-01T13:08:10Z"
