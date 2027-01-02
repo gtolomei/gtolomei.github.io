@@ -928,7 +928,7 @@
       "recommender"
     ],
     "url": "http://arxiv.org/abs/2208.04222",
-    "citations": 51
+    "citations": 52
   },
   {
     "key": "W4320024272",
@@ -1066,7 +1066,7 @@
     "year": 2020,
     "venue": "DMKD",
     "venue_full": "Data Mining and Knowledge Discovery",
-    "venue_key": "datamine",
+    "venue_key": "dmkd",
     "type": "q1",
     "topics": [
       "adversarial"

@@ -1,5 +1,5 @@
 // AUTO-GENERATED — do not edit manually
-// Last updated: 2027-01-01T13:08:10Z
+// Last updated: 2027-01-02T11:33:36Z
 window.PUBLICATIONS = [
   {
     "key": "W7252844921",
@@ -930,7 +930,7 @@ window.PUBLICATIONS = [
       "recommender"
     ],
     "url": "http://arxiv.org/abs/2208.04222",
-    "citations": 51
+    "citations": 52
   },
   {
     "key": "W4320024272",
@@ -1068,7 +1068,7 @@ window.PUBLICATIONS = [
     "year": 2020,
     "venue": "DMKD",
     "venue_full": "Data Mining and Knowledge Discovery",
-    "venue_key": "datamine",
+    "venue_key": "dmkd",
     "type": "q1",
     "topics": [
       "adversarial"
@@ -1721,8 +1721,8 @@ window.PUBLICATIONS = [
   }
 ];
 window.SCHOLAR = {
-  "citations": 2878,
+  "citations": 2882,
   "h_index": 25,
   "i10_index": 41
 };
-window.PUBLICATIONS_TS = "2027-01-01T13:08:10Z"
+window.PUBLICATIONS_TS = "2027-01-02T11:33:36Z"
